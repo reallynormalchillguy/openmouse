@@ -74,6 +74,7 @@ export type DriverModules = typeof import("@openmouse/protocol/drivers/endgame/e
   & typeof import("@openmouse/protocol/drivers/fater/hid")
   & typeof import("@openmouse/protocol/drivers/rapoo/hid")
   & typeof import("@openmouse/protocol/drivers/coolermaster/hid")
+  & typeof import("@openmouse/protocol/drivers/coolermaster/mm712-hid")
   & typeof import("@openmouse/protocol/drivers/ajazz/hid")
   & typeof import("@openmouse/protocol/drivers/redragon/m690-pro-hid")
   & typeof import("@openmouse/protocol/drivers/redragon/m719-pro-hid")
@@ -148,6 +149,7 @@ export function ensureDriverModules(): Promise<DriverModules> {
     import("@openmouse/protocol/drivers/fater/hid"),
     import("@openmouse/protocol/drivers/rapoo/hid"),
     import("@openmouse/protocol/drivers/coolermaster/hid"),
+    import("@openmouse/protocol/drivers/coolermaster/mm712-hid"),
     import("@openmouse/protocol/drivers/ajazz/hid"),
     import("@openmouse/protocol/drivers/redragon/m690-pro-hid"),
     import("@openmouse/protocol/drivers/redragon/m719-pro-hid"),
